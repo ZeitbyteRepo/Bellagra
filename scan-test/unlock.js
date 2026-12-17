@@ -6,7 +6,7 @@ async function openReview() {
   try {
     const bytes = Uint8Array.from(fragment.match(/../g), s => parseInt(s, 16));
     const key = await crypto.subtle.importKey('raw', bytes, 'AES-GCM', false, ['decrypt']);
-    const response = await fetch('./review.bin?v=2', {redirect: 'error', signal: AbortSignal.timeout(30000)});
+    const response = await fetch('./review.bin?v=3', {redirect: 'error', signal: AbortSignal.timeout(90000)});
     if (!response.ok) throw Error('Unavailable');
     const data = new Uint8Array(await response.arrayBuffer());
     const clear = await crypto.subtle.decrypt({name:'AES-GCM', iv:data.slice(0,12)}, key, data.slice(12));
