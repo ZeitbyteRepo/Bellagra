@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="referrer" content="no-referrer">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; worker-src 'self'; style-src 'unsafe-inline'; connect-src 'self'; img-src data:; base-uri 'none'; form-action 'none'">
+<title>Room scan · V6</title>
+<link rel="icon" href="data:,">
+<style>
+body{margin:0;background:#121619;color:#fafafa;font:15px system-ui,sans-serif}
+main,canvas{position:absolute;inset:0;width:100%;height:100%;touch-action:none}
+main{cursor:grab}main:active{cursor:grabbing}
+header,nav{position:fixed;background:#121619ed;display:flex;align-items:center;gap:12px;left:16px;border-radius:6px}
+header{top:16px;padding:10px 14px;max-width:calc(100% - 60px);flex-wrap:wrap;pointer-events:none}
+output{font-size:13px;color:#bce6da;font-variant-numeric:tabular-nums}
+nav{bottom:max(16px,env(safe-area-inset-bottom));padding:4px;gap:4px}
+button{background:none;color:inherit;border:none;min-width:44px;min-height:44px;font:inherit;cursor:pointer;border-radius:4px}
+button:hover,button:focus-visible{background:#37514f}
+span{padding:0 12px;font-size:13px}
+@media(max-width:580px){span{display:none}}
+</style>
+<meta name="robots" content="noindex,nofollow,noarchive,noimageindex">
+<main tabindex="0" aria-label="Room scan. Drag or use arrow keys to orbit. Pinch or scroll to zoom."></main>
+<header><strong>Room scan · V6</strong><output>Loading preview…</output></header>
+<nav aria-label="Camera"><button id="reset">Reset</button><button id="out" aria-label="Zoom out">−</button><button id="in" aria-label="Zoom in">+</button><span>Drag to orbit · Scroll to zoom</span></nav>
+<script type="module" src="app.js"></script>
+</html>
